@@ -1,9 +1,9 @@
-# Sensitive files only (from current project view)
 .env
 scripts/automation_credentials.json
 terraform/.terraform/
 terraform/terraform.tfstate
 terraform/terraform.tfstate.backup
+terraform/.terraform.lock.hcl
 
 
 
